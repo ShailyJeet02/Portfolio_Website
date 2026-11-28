@@ -1,9 +1,9 @@
-
 name: Deploy React Portfolio to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -11,15 +11,8 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: "pages"
-  cancel-in-progress: true
-
 jobs:
   deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
 
     steps:
@@ -37,11 +30,6 @@ jobs:
 
       - name: Build project
         run: npm run build
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
-         with:
-           enablement: true
 
       - name: Upload build files
         uses: actions/upload-pages-artifact@v3
