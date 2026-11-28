@@ -1,21 +1,69 @@
-<<<<<<< HEAD
-# React + Vite
+# Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website built using **React.js** and **Vite**.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is created to showcase my skills, projects, and personal information through a portfolio website.
 
-## React Compiler
+The website is currently under development. At this stage, it contains dummy/sample data and placeholder content that will be replaced with my actual information in future updates.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- AOS (Animate On Scroll)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Portfolio_Website
-A personal portfolio website built using React and Vite.
->>>>>>> abf3c20cedecd78dc6c8b2410b229d1e79521cc1
+## Features
+
+- Responsive navigation bar
+- Hero section
+- About section
+- Skills section
+- Projects section
+- Contact section
+- Dark mode
+- Scroll animations
+
+## Project Status
+
+**Work in Progress 🚧**
+
+Please note that the current website uses dummy data and placeholder information. Content, personal details, and project information will be updated as development progresses.
+
+## How to Run Locally
+
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite in your browser.
+
+## Purpose
+
+This project is part of my frontend development learning journey. I am building and improving it to practice React, CSS, JavaScript, and responsive web design.
+
+## Future Improvements
+
+- Replace dummy data with actual personal information.
+- Add real projects and their live links.
+- Improve responsive design.
+- Enhance UI and user experience.
+- Complete the contact section.
+
+---
+
+**Note:** This portfolio is currently a learning project and is under development.
